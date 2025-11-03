@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="bracelet.css">
+    <title>Bracelet</title>
+   
+  </head>
+<script>
+  // Show popup when scrolled halfway down
+  window.addEventListener("scroll", function () {
+    const scrollTop = window.scrollY;
+    const scrollHeight = document.documentElement.scrollHeight - window.innerHeight;
+    const halfway = scrollHeight / 2;
+
+    if (scrollTop > halfway && !sessionStorage.getItem("giftShown")) {
+      document.getElementById("giftPopup").style.display = "flex";
+      sessionStorage.setItem("giftShown", "true");
+    }
+  });
+
+  function closeGift() {
+    document.getElementById("giftPopup").style.display = "none";
+  }
+
+  function claimGift() {
+    alert("🎉 Thank you! Your Kriti Silver gift is on the way!");
+    closeGift();
+  }
+
+
+</script>
+  <body>
+   <div class="header">
+      <div class="headTop">
+        <div class="logo">
+          <img src="../../assets/logoKritisilvers.jpg" alt="Kriti Silvers" />
+          <h3>Kriti Silvers</h3>
+        </div>
+        <div class="searchIndex">
+          <input type="text" placeholder="  Search.." />
+        </div>
+        <div class="cart">
+          <i class="fa-regular fa-house"></i>
+          <i class="fa-regular fa-heart"></i>
+          <i class="fa-regular fa-circle-user"></i>
+          <i class="fa-solid fa-bag-shopping"></i>
+        </div>
+      </div>
+
+      <div class="headBottom">
+        <a href="../Earrings/earrings.html"><i class="fa-solid fa-ring"></i> Earrings</a>
+        <a href="../Rings/rings.html"><i class="fa-solid fa-ring"></i> Rings</a>
+        <a href="../Chains/chains.html"><i class="fa-solid fa-link"></i> Chains</a>
+        <a href="../Bracelets/bracelet.html"><i class="fa-solid fa-link"></i> Bracelets</a>
+        <a href="../Anklets/anklets.html"><i class="fa-solid fa-link"></i> Anklets</a>
+        <a><i class="fa-solid fa-link"></i> All</a>
+      </div>
+    </div>
+
+    <div class="main">
+      <div class="featured">
+        <h2>Featured Collections</h2>
+        <div class="collectionCards">
+          <div class="card">
+            <img src="../../assets/earring.jpeg" alt="Earring" />
+            <h4>Earrings</h4>
+          </div>
+          <div class="card">
+            <img src="../../assets/ring_5.heic" alt="Ring" />
+            <h4>Rings</h4>
+          </div>
+          <div class="card">
+            <img src="../../assets/chain_1 (1).webp" alt="Chain" />
+            <h4>Chains</h4>
+          </div>
+          <div class="card">
+            <img src="../../assets/stead_2.jpeg" alt="Stead" />
+            <h4>Steads</h4>
+          </div>
+          <div class="card">
+            <img src="../../assets/bracelet_1.JPG" alt="Bracelet" />
+            <h4>Bracelets</h4>
+        </div>
+      </div>
+    </div>
+    <!-- ✨ Poster Section Between Collections -->
+<div class="posterContainer">
+   <div class="poster">
+  <img src="../../assets/offerBanner.webp" alt="Silver Offer Poster" />
+  <div class="posterText">
+    <h2>✨ Festive Silver Collection ✨</h2>
+    <p>Up to <strong>40% OFF</strong> on handcrafted silver jewelry!</p>
+    <button>Shop Now</button>
+  </div>
+</div>
+ 
+<div class="poster">
+  <img src="../../assets/offerBanner.webp" alt="Silver Offer Poster" />
+  <div class="posterText">
+    <h2>✨ Festive Silver Collection ✨</h2>
+    <p>Up to <strong>40% OFF</strong> on handcrafted silver jewelry!</p>
+    <button>Shop Now</button>
+  </div>
+</div>
+</div>
+<div class="collectionCards">
+          <div class="card">
+            <img src="../../assets/earring.jpeg" alt="Earring" />
+            <h4>Earrings</h4>
+          </div>
+          <div class="card">
+            <img src="../../assets/ring_5.heic" alt="Ring" />
+            <h4>Rings</h4>
+          </div>
+          <div class="card">
+            <img src="../../assets/chain_1 (1).webp" alt="Chain" />
+            <h4>Chains</h4>
+          </div>
+          <div class="card">
+            <img src="../../assets/stead_2.jpeg" alt="Stead" />
+            <h4>Steads</h4>
+          </div>
+          <div class="card">
+            <img src="../../assets/bracelet_1.JPG" alt="Bracelet" />
+            <h4>Bracelets</h4>
+        </div>
+      </div>
+    </div>
+ <div class="banner">
+        <img src="../../assets/bannerA.webp" alt="Kriti Silvers" />
+        <img src="../../assets/bannerB.webp" alt="Kriti Silvers" />
+        <img src="../../assets/bannerC.jpg" alt="Kriti Silvers" />
+      </div>
+    <div class="collectionCards">
+          <div class="card">
+            <img src="../../assets/earring.jpeg" alt="Earring" />
+            <h4>Earrings</h4>
+          </div>
+          <div class="card">
+            <img src="../../assets/ring_5.heic" alt="Ring" />
+            <h4>Rings</h4>
+          </div>
+          <div class="card">
+            <img src="../../assets/chain_1 (1).webp" alt="Chain" />
+            <h4>Chains</h4>
+          </div>
+          <div class="card">
+            <img src="../../assets/stead_2.jpeg" alt="Stead" />
+            <h4>Steads</h4>
+          </div>
+          <div class="card">
+            <img src="../../assets/bracelet_1.JPG" alt="Bracelet" />
+            <h4>Bracelets</h4>
+        </div>
+      </div>
+    </div>
+<!-- 🎁 Gift Card Popup -->
+<div id="giftPopup" class="gift-popup">
+  <div class="popup-content">
+    <span class="close-btn" onclick="closeGift()">×</span>
+    <img src="../../assets/ring_5.heic" alt="Gift Box" class="gift-icon" />
+    <h2>🎁 Surprise Gift Awaits!</h2>
+    <p>Scroll rewards unlocked! Claim your exclusive Kriti Silver offer now.</p>
+    <button onclick="claimGift()">Claim Gift</button>
+  </div>
+</div>
+    <!-- ✨ BEAUTIFUL FOOTER -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-column footerLogo">
+          <div>
+            <img src="../../assets/logoKritisilvers.jpg" alt="Kriti Silvers" />
+          <h3>Kriti Silvers</h3>
+          </div>
+          <p>Handcrafted Silver Jewellery for Every Occasion.</p>
+
+        </div>
+        <div class="footer-column quickLinks">
+          <h3>ABOUT</h3>
+          <p>Who are we?</p>
+          <p>Services</p>
+          <p>Contact Us</p>
+        </div>
+        <div class="footer-column quickLinks">
+          <h3>QUICK LINKS</h3>
+          <p>Earrings</p>
+          <p>Rings</p>
+          <p>Chains</p>
+          <p>Bracelets</p>
+          <p>Anklets</p>
+          <p>All</p>
+        </div>
+
+        <div class="footer-column policies">
+          <h3>POLICIES</h3>
+          <p>National Orders</p>
+          <p>Shipping Policy</p>
+          <p>Refund Policy</p>
+          <p>Privacy Policy</p>
+          <p>Terms & Conditions</p>
+        </div>
+
+        <div class="footer-column collections">
+          <h3>OUR TOP COLLECTIONS</h3>
+          <pre>
+Silver Necklaces | Silver Earrings | 
+Silver Bracelets |Silver Anklets | 
+Silver Rings | Silver Gifts |
+Silver Jewellery for Men & Women
+          </pre>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+         <div class="social-icons">
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        <p>© 2025 Kriti Silvers | Crafted with ❤️ in India</p>
+      </div>
+    </footer>
+  </body>
+</html>
